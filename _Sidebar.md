@@ -1,5 +1,5 @@
-* [**Introduction**](https://github.com/KimGyunYop/Mobile_programming_2019_term/wiki/Introduction)
-* [**Contents**](https://github.com/KimGyunYop/Mobile_programming_2019_term/wiki//Contents)
+[**Introduction**](https://github.com/KimGyunYop/Mobile_programming_2019_term/wiki/Introduction)
+[**Contents**](https://github.com/KimGyunYop/Mobile_programming_2019_term/wiki//Contents)
 
 **Activity**
 * [Server](https://github.com/KimGyunYop/Network_TermProject/wiki/SERVER)
