@@ -1,1 +1,32 @@
-a
+## MEMBER INFO.
+|ID|NAME|E-mail address|
+|:---------:|:------------:|:------------------------------|
+|201735810|**Kim Gyun Yop**|gyop0817@naver.com|
+|201735831|**Park So Young**|parksoyoung1205@daum.net|
+|201735896|**Ha Eun Young **|eunyoung3250@naver.com|
+
+## ROLES OF EACH MEMBER
+|NAME|ROLES|
+|:------------:|:-----------------------------|
+|Kim Gyun Yop|Prevent Algorithm ,Socket programming|
+|Park So Young|GUI(Game) design , Car and ServerCar programming, Dealt socket communication|
+|Ha Eun Young |Make and Design first scene and last scene|
+
+## HISTORY OF PROJECT
+|DATE|ACTIVE|
+|:-----:|:----------------|
+|10/08|Select Theme, Start making 1st proposal|
+|10/11|1st presentation (presenter: **Go Gwang Cheon**)|
+|10/17|TA Meeting|
+|10/28|Start making the 2nd proposal wiki|
+|11/28~11/02|Exercise about socket and Unity|
+|11/02|1st Meeting|
+|11/04|Start coding|
+|11/15|2nd Meeting(About overall feature)|
+|11/15~11/20|Make map|
+|11/20|3rd Meeting & End to make user GUI and program|
+|11/29|4th Meeting(About socket programming)|
+|12/04|5th Meeting & End to make Socket programming|
+|12/08|Finish coding|
+|12/08~12/11|Prepare Presentation & Bug fix|
+|12/11|Final Presentation (presenter: **Kim Gyun Yop**)|
