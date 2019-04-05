@@ -3,7 +3,7 @@
 |:---------:|:------------:|:------------------------------|
 |201735810|**Kim Gyun Yop**|gyop0817@naver.com|
 |201735831|**Park So Young**|parksoyoung1205@daum.net|
-|201735896|**Ha Eun Young **|eunyoung3250@naver.com|
+|201735896|**Ha Eun Young**|eunyoung3250@naver.com|
 
 ## ROLES OF EACH MEMBER
 |NAME|ROLES|
