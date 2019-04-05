@@ -8,9 +8,9 @@
 ## ROLES OF EACH MEMBER
 |NAME|ROLES|
 |:--------------:|:-------------|
-|Kim Gyun Yop|Prevent Algorithm ,Socket programming|
-|Park So Young|GUI(Game) design , Car and ServerCar programming, Dealt socket communication|
-|Ha Eun Young |Make and Design first scene and last scene|
+|**Kim Gyun Yop**|Prevent Algorithm ,Socket programming|
+|**Park So Young**|GUI(Game) design , Car and ServerCar programming, Dealt socket communication|
+|**Ha Eun Young**|Make and Design first scene and last scene|
 
 ## HISTORY OF PROJECT
 |DATE|ACTIVE|
