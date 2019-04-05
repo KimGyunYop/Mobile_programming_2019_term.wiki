@@ -1,6 +1,6 @@
 #### sign in and sign up page
 ## **UI** 
-<img src="https://user-images.githubusercontent.com/44080708/55605386-3c0eb180-57af-11e9-8519-bc87703a5050.png" width="20%">
+<img src="https://user-images.githubusercontent.com/44080708/55605882-9577e000-57b1-11e9-8623-77b0be8eacad.png" width="20%">
 <p3>
 
 
