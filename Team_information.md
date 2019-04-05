@@ -8,25 +8,14 @@
 ## ROLES OF EACH MEMBER
 |NAME|ROLES|
 |:--------------:|:-------------|
-|**Kim Gyun Yop**|Prevent Algorithm ,Socket programming|
-|**Park So Young**|GUI(Game) design , Car and ServerCar programming, Dealt socket communication|
-|**Ha Eun Young**|Make and Design first scene and last scene|
+|**Kim Gyun Yop**|Network design, authority permission|
+|**Park So Young**|DB design, GUI design|
+|**Ha Eun Young**|Scheduling design, GUI design|
 
 ## HISTORY OF PROJECT
 |DATE|ACTIVE|
 |:-----:|:----------------|
-|10/08|Select Theme, Start making 1st proposal|
-|10/11|1st presentation (presenter: **Go Gwang Cheon**)|
-|10/17|TA Meeting|
-|10/28|Start making the 2nd proposal wiki|
-|11/28~11/02|Exercise about socket and Unity|
-|11/02|1st Meeting|
-|11/04|Start coding|
-|11/15|2nd Meeting(About overall feature)|
-|11/15~11/20|Make map|
-|11/20|3rd Meeting & End to make user GUI and program|
-|11/29|4th Meeting(About socket programming)|
-|12/04|5th Meeting & End to make Socket programming|
-|12/08|Finish coding|
-|12/08~12/11|Prepare Presentation & Bug fix|
-|12/11|Final Presentation (presenter: **Kim Gyun Yop**)|
+|3/22|Topic decision|
+|3/29|Specify topic idea|
+|4/05|Make 1st presentation PPT & Wiki|
+|4/08|1st proposal presentation|
